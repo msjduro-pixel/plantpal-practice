@@ -9,6 +9,9 @@ const readings = [
   { name: "Monstera", moisture: 22 },
   { name: "Snake Plant", moisture: 15 },
   { name: "Pothos", moisture: 64 },
+  { name: "Fern", moisture: 45 },
+  { name: "Cactus", moisture: 30 },
+  { name: "Aloe", moisture: 10 },
 ];
 
 // Fix: the AI used > so it picked wet plants. Dry soil means moisture BELOW 30, so I changed it to <.
